@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HelpWave – Every Small Help Makes a Difference</title>
+<meta name="description" content="HelpWave – ek personal PC-building dream. Small Help, Big Dreams. Har rupye ka hisaab sabke samne.">
+<meta name="theme-color" content="#101827">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>❤️</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="logo">Help<span>Wave</span></div>
+    <nav>
+      <a href="#top">Home</a>
+      <a class="don" href="#donate">Donate</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <!-- 2. HERO -->
+  <section class="hero">
+    <div class="kicker">Official Page • Our Dream ₹1,00,000</div>
+    <h1>A Dream Starts With Small Support <span class="hrt">❤️</span></h1>
+    <p>Gaming, Coding, Learning aur Creating ke liye ek apna PC banane ka sapna. Help us build a PC to learn, create, develop and game.</p>
+    <div class="goalbig">
+      <div class="amt">₹1,00,000</div>
+      <div class="lbl">TOTAL GOAL • CURRENT TARGET ₹5,000 (POWER SUPPLY + UPS)</div>
+    </div>
+    <a class="btn" href="#donate">SUPPORT HELPWAVE</a>
+    <p class="note">Donate any amount, even ₹1. Every contribution is voluntary. Thank you for being here!</p>
+  </section>
+
+  <!-- 3. LIVE PROGRESS -->
+  <section>
+    <h2>Live Progress</h2>
+    <div class="statgrid">
+      <div class="stat"><div class="v" id="stRaised">₹0</div><div class="k">Total raised</div></div>
+      <div class="stat"><div class="v" id="stLeft">₹1,00,000</div><div class="k">Remaining to goal</div></div>
+    </div>
+    <div class="bar"><i id="barDream"></i></div>
+    <div class="barlabel"><span id="pctDream">0% of dream</span><span>₹1,00,000</span></div>
+  </section>
+
+  <!-- 4. CURRENT TARGET -->
+  <section>
+    <h2>Current Target</h2>
+    <div class="target">
+      <div class="t">Power Supply + UPS</div>
+      <div class="a">₹5,000</div>
+      <div class="bar"><i id="barPsu"></i></div>
+      <div class="barlabel"><span id="pctPsu">0% raised</span><span id="psuLeft">₹5,000 remaining</span></div>
+    </div>
+  </section>
+
+  <!-- 5. DONATE NOW -->
+  <section id="donate">
+    <h2>Support Our Dream <span style="color:#ff5b7a">❤️</span></h2>
+    <p class="lead">Scan the QR code using any supported UPI app.</p>
+    <div class="card donate-card">
+      <img src="assets/qr-code.jpg" alt="HelpWave UPI QR code">
+      <div class="upirow">
+        <code>nitinsonkar811@nyes</code>
+        <button class="copybtn" id="copyBtn" onclick="copyUpi()">COPY UPI ID</button>
+      </div>
+      <div class="donrow">
+        <a class="btn" href="upi://pay?pa=nitinsonkar811@nyes&pn=Nitin%20Sonkar&cu=INR">DONATE VIA UPI</a>
+        <button class="btn outline small" id="shareBtn" onclick="sharePage()">SHARE THIS PAGE</button>
+      </div>
+      <p class="apps">GPay • PhonePe • Paytm • Bhim • any UPI app</p>
+      <p class="note">Please verify the payment details and beneficiary name in your UPI app before paying.</p>
+    </div>
+  </section>
+
+  <!-- 6. OUR STORY -->
+  <section class="story">
+    <h2>Our Story</h2>
+    <p><b>HelpWave ek personal PC-building campaign hai</b> — registered charity nahi. Ek student ka apna sapna hai: ek aisa PC jispe gaming ho, coding ho, AI seekha ja sake aur content banaya ja sake.</p>
+    <p>Iska shuruaat zero se ho rahi hai — ek-ek part ke saath. Pehla target Power Supply + UPS ka hai, kyunki bijli ka saath na mile to koi bhi kaam ruk jata hai.</p>
+    <p>Hum yahan koi drama nahi karte — sirf sach: jitna aaya, jitna kharch hua, sab is page par sabke samne likha jayega.</p>
+  </section>
+
+  <!-- 7. OUR GOALS -->
+  <section>
+    <h2>Our Goals</h2>
+    <div class="goalgrid">
+      <div class="goal"><div class="e">🎮</div><div class="t">Gaming</div><div class="d">Build and enjoy a gaming setup.</div></div>
+      <div class="goal"><div class="e">💻</div><div class="t">Coding & Development</div><div class="d">Websites, software aur projects.</div></div>
+      <div class="goal"><div class="e">🤖</div><div class="t">AI & Learning</div><div class="d">AI tools explore aur nayi skills.</div></div>
+      <div class="goal"><div class="e">🎬</div><div class="t">Editing & Content</div><div class="d">Behtar videos aur content banana.</div></div>
+    </div>
+  </section>
+
+  <!-- 8. TRANSPARENCY -->
+  <section>
+    <h2>Transparency Matters</h2>
+    <p class="lead">We will share regular updates about the amount received and how it is used.</p>
+    <div class="statgrid">
+      <div class="stat"><div class="v" id="stReceived">₹0</div><div class="k">Total received</div></div>
+      <div class="stat"><div class="v" id="stSpent">₹0</div><div class="k">Total spent</div></div>
+      <div class="stat"><div class="v" id="stBalance">₹0</div><div class="k">Current balance</div></div>
+      <div class="stat"><div class="v" id="stGoalLeft">₹1,00,000</div><div class="k">Remaining goal</div></div>
+    </div>
+    <p class="note">Figures sirf verified records se update hote hain — har donation aur kharch ka record rakha jata hai.</p>
+  </section>
+
+  <!-- 9. DAILY UPDATES -->
+  <section>
+    <h2>Daily Updates</h2>
+    <p class="lead">Taarikh ke hisaab se update. Yahan sirf verified payments dikhayi jaati hain.</p>
+    <table>
+      <thead><tr><th>Date</th><th>Update</th><th>Amount</th></tr></thead>
+      <tbody id="updatesBody"></tbody>
+    </table>
+    <p class="note" id="updatesEmpty">Updates yahan roz apne aap dikhenge — pehla update aane par.</p>
+  </section>
+
+  <!-- 10. KING OF THE DAY -->
+  <section>
+    <h2>King of the Day 👑</h2>
+    <div class="king">
+      <div class="crown">👑</div>
+      <div class="who">Coming Soon</div>
+      <div class="d">Daily top supporter yahan unki permission ke saath featured hoga — naam ya nickname, amount aur date ke saath.</div>
+    </div>
+  </section>
+
+  <!-- 11. OUR PROMISE -->
+  <section>
+    <h2>Our Promise</h2>
+    <div class="promise">
+      <b>Our Dream Doesn't End Here.</b>
+      <p>PC ka dream poora hone ke baad HelpWave ka use doosron ki madad ke liye hoga — aur kindness aage badhne ki koshish rahegi. ❤️</p>
+    </div>
+  </section>
+
+  <!-- 12. FAQ -->
+  <section>
+    <h2>FAQ</h2>
+    <div class="faq"><button onclick="faq(this)">Why are you collecting money? <span>▾</span></button>
+      <div class="a">Ek personal PC build karne ke liye — gaming, coding, AI seekhne aur content banane ke liye. Ye personal campaign hai, charity nahi.</div></div>
+    <div class="faq"><button onclick="faq(this)">How much is the total goal? <span>▾</span></button>
+      <div class="a">Kul ₹1,00,000 — poore PC ke liye, part by part.</div></div>
+    <div class="faq"><button onclick="faq(this)">What is the current target? <span>▾</span></button>
+      <div class="a">₹5,000 — Power Supply + UPS pehle kharidne ke liye.</div></div>
+    <div class="faq"><button onclick="faq(this)">Can I donate ₹1? <span>▾</span></button>
+      <div class="a">Bilkul. ₹1 bhi matter karta hai — koi bhi amount de sakte ho, ye completely voluntary hai.</div></div>
+    <div class="faq"><button onclick="faq(this)">How can I verify the updates? <span>▾</span></button>
+      <div class="a">Har rupee ka record is page ke Daily Updates section me date ke saath dikhega, aur daily Instagram pe bhi update aata hai.</div></div>
+    <div class="faq"><button onclick="faq(this)">What happens after the PC is built? <span>▾</span></button>
+      <div class="a">Us PC se seekha aur banaya hua sab public share hoga, aur HelpWave aage doosron ki madad ke liye use hoga.</div></div>
+    <div class="faq"><button onclick="faq(this)">Is this a registered charity? <span>▾</span></button>
+      <div class="a">Nahi. Ye ek vyaktigat PC-building campaign hai, registered charity nahi. Koi bhi contribution poori tarah voluntary hai.</div></div>
+  </section>
+
+  <!-- 13. SOCIAL MEDIA -->
+  <section>
+    <h2>Follow HelpWave</h2>
+    <p class="lead">Daily updates aur poori journey yahan milti hai.</p>
+    <div class="socials">
+      <a href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- 14. FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="fw">HELPWAVE</div>
+    <p>Thank you for being part of our journey. ❤️</p>
+    <p>Contact: Instagram DM @helpwave_official</p>
+    <p>Ye ek personal PC-building campaign hai, registered charity nahi. Donations voluntary hain; payment dete samay UPI app me beneficiary name zaroor verify karein. Amounts manually verified records se update hote hain.</p>
+    <p>© <span id="yr"></span> HelpWave • Small Help, Big Dreams.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

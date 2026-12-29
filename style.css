@@ -1,0 +1,109 @@
+/* HelpWave – clean, trustworthy, mobile-first */
+:root{
+  --navy:#101827; --navy2:#1a2436; --green:#16A36A; --gold:#D69E36;
+  --white:#ffffff; --muted:#9fb0c7; --card:#ffffff; --line:#e5eaf1;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Devanagari',sans-serif;
+  background:var(--navy);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+
+/* header */
+header{position:sticky;top:0;z-index:9;background:rgba(16,24,39,.92);backdrop-filter:blur(6px);
+  border-bottom:1px solid rgba(255,255,255,.08)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.logo{font-weight:900;font-size:20px;letter-spacing:.5px}
+.logo span{color:var(--green)}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;margin-left:16px}
+nav a.don{color:#fff;background:var(--green);padding:7px 14px;border-radius:999px}
+
+/* hero */
+.hero{text-align:center;padding:34px 0 22px}
+.kicker{display:inline-block;background:rgba(214,158,54,.15);color:var(--gold);border:1px solid rgba(214,158,54,.4);
+  font-size:12px;font-weight:700;letter-spacing:2px;padding:5px 14px;border-radius:999px;text-transform:uppercase}
+.hero h1{font-size:30px;font-weight:900;margin:14px 0 8px;line-height:1.25}
+.hero h1 .hrt{color:#ff5b7a}
+.hero p{color:var(--muted);font-size:15px;max-width:480px;margin:0 auto}
+.goalbig{margin:18px 0 6px}
+.goalbig .amt{font-size:40px;font-weight:900;color:var(--gold)}
+.goalbig .lbl{color:var(--muted);font-size:13px;letter-spacing:1px}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:800;font-size:16px;
+  padding:14px 30px;border-radius:14px;text-decoration:none;border:0;cursor:pointer}
+.btn.small{padding:10px 18px;font-size:14px}
+.btn.outline{background:transparent;border:2px solid var(--green);color:var(--green)}
+.center{text-align:center}
+
+/* sections */
+section{padding:26px 0}
+section h2{font-size:21px;font-weight:800;margin-bottom:4px}
+section .lead{color:var(--muted);font-size:14px;margin-bottom:14px}
+.card{background:var(--card);color:var(--navy);border-radius:16px;padding:18px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+
+/* progress */
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.stat{background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;text-align:center}
+.stat .v{font-size:20px;font-weight:900;color:var(--gold)}
+.stat .k{color:var(--muted);font-size:12px}
+.bar{background:rgba(255,255,255,.12);border-radius:999px;height:14px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:999px;transition:width .8s}
+.barlabel{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:6px}
+
+/* target */
+.target{border:2px solid var(--gold);background:rgba(214,158,54,.08);border-radius:16px;padding:16px 18px;margin-top:10px}
+.target .t{font-weight:800;font-size:16px}
+.target .a{font-size:28px;font-weight:900;color:var(--gold)}
+
+/* donate */
+.donate-card{margin-top:6px}
+.donate-card img{width:100%;max-width:340px;display:block;margin:0 auto;border-radius:12px;border:1px solid var(--line)}
+.upirow{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;background:#f2f5f9;border-radius:12px;padding:10px 12px}
+.upirow code{font-weight:800;color:var(--navy);font-size:15px;word-break:break-all}
+.copybtn{background:var(--navy);color:#fff;border:0;font-weight:800;font-size:13px;padding:9px 16px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.donrow{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.note{color:var(--muted);font-size:12.5px;margin-top:12px;text-align:center}
+.apps{color:var(--muted);font-size:12.5px;margin-top:6px;text-align:center}
+
+/* goals */
+.goalgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.goal{background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px}
+.goal .e{font-size:24px}
+.goal .t{font-weight:800;font-size:14px;margin-top:4px}
+.goal .d{color:var(--muted);font-size:12.5px}
+
+/* story + promise */
+.story p{color:var(--muted);font-size:14.5px;margin-bottom:10px}
+.story b{color:#fff}
+.promise{background:linear-gradient(135deg,rgba(22,163,106,.12),rgba(214,158,54,.12));
+  border:1px solid rgba(22,163,106,.35);border-radius:16px;padding:18px;text-align:center}
+.promise p{color:var(--muted);font-size:14.5px;margin-top:6px}
+
+/* updates */
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--navy2);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid rgba(255,255,255,.08)}
+th{color:var(--gold);font-size:12px;letter-spacing:.5px}
+.empty{text-align:center;color:var(--muted);padding:14px}
+
+/* king */
+.king{background:linear-gradient(135deg,rgba(214,158,54,.14),rgba(255,255,255,.05));
+  border:1px solid rgba(214,158,54,.4);border-radius:16px;padding:18px;text-align:center}
+.king .crown{font-size:34px}
+.king .who{font-weight:900;font-size:18px;margin-top:4px}
+.king .d{color:var(--muted);font-size:12.5px;margin-top:2px}
+
+/* faq */
+.faq{border:1px solid rgba(255,255,255,.12);border-radius:12px;margin-top:10px;overflow:hidden}
+.faq button{width:100%;background:var(--navy2);color:#fff;border:0;text-align:left;font-weight:700;
+  font-size:14.5px;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between}
+.faq .a{display:none;padding:12px 16px;color:var(--muted);font-size:13.5px;background:rgba(255,255,255,.03)}
+.faq.open .a{display:block}
+
+/* socials */
+.socials{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.socials a{color:#fff;text-decoration:none;font-weight:700;font-size:14px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:10px 18px;border-radius:999px}
+.socials a:hover{border-color:var(--green)}
+
+footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:12.5px}
+footer .fw{color:var(--gold);font-weight:800;font-size:14px}
+footer p{margin-top:8px}
