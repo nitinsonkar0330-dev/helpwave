@@ -7,7 +7,7 @@ Goal: ₹1,00,000 (apna PC — Gaming, Coding, AI, Editing). Pehla target: ₹5,
 - `index.html` – poora page content (14 sections)
 - `style.css` – design (dark navy #101827, green #16A36A, gold #D69E36)
 - `script.js` – progress, copy UPI, share, daily updates
-- `assets/qr-code.jpg` – asli UPI QR
+- `assets/qr-card.jpg` – asli Navi UPI QR card (build time par decode hota hai)
 - `.github/workflows/deploy.yml` – GitHub Pages auto-deploy
 
 ## Roz update kaise karein
@@ -18,3 +18,5 @@ Goal: ₹1,00,000 (apna PC — Gaming, Coding, AI, Editing). Pehla target: ₹5,
 
 ## Hosting
 GitHub Pages par free hamesha — har push ke baad workflow khud deploy kar deta hai.
+
+deploy ping: 2026-12-30 00:46 IST (Pages enable ke baad pehla deploy)
