@@ -27,6 +27,18 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Build QR asset
+        run: |
+          pip install qrcode
+          python3 - <<'PY'
+          import qrcode, qrcode.image.svg
+          payload = "upi://pay?pa=nitinsonkar811@nyes&pn=NITIN SONKAR"
+          qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=10, border=2)
+          qr.add_data(payload)
+          qr.make(fit=True)
+          img = qr.make_image(image_factory=qrcode.image.svg.SvgPathImage, fill_color="#101827", back_color="white")
+          img.save("assets/qr-code.svg")
+          PY
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
