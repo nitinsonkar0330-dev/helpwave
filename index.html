@@ -21,10 +21,7 @@
   <div class="wrap hd">
     <div class="logo"><img src="assets/logo-real.jpg" alt="HelpWave logo">Help<span>Wave</span></div>
     <div class="hdright">
-      <div class="langt" role="group" aria-label="Language">
-        <button class="langbtn active" data-lang="hi" onclick="setLang('hi')">हिंदी</button>
-        <button class="langbtn" data-lang="en" onclick="setLang('en')">EN</button>
-      </div>
+      <button class="langbtn" id="langBtn" onclick="toggleLang()" aria-label="Switch to English">EN</button>
       <nav>
         <a href="#top">Home</a>
         <a class="don" href="#donate">Donate</a>

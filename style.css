@@ -1,4 +1,4 @@
-/* HelpWave v2.1 – language toggle */
+/* HelpWave v2.2 – single language toggle button */
 :root{
   --navy:#0b1220; --navy2:#101a2c; --panel:#141f33; --green:#16A36A; --green2:#0e8f5a;
   --gold:#D69E36; --white:#fff; --muted:#9fb0c7; --line:rgba(255,255,255,.1);
@@ -28,16 +28,15 @@ nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;mar
 nav a.don{color:#fff;background:linear-gradient(135deg,var(--green),var(--green2));padding:8px 14px;
   border-radius:999px;box-shadow:0 4px 14px rgba(22,163,106,.35)}
 
-/* language toggle */
-.langt{display:flex;gap:3px;background:rgba(255,255,255,.08);border:1px solid var(--line);
-  border-radius:999px;padding:3px}
-.langbtn{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:12px;
-  padding:5px 11px;border-radius:999px;cursor:pointer;font-family:'Poppins',sans-serif}
-.langbtn.active{background:var(--green);color:#fff}
+/* single language toggle button: shows the language it switches TO */
+.langbtn{border:1px solid rgba(214,158,54,.5);background:rgba(214,158,54,.12);color:var(--gold);
+  font-weight:800;font-size:12.5px;padding:8px 15px;border-radius:999px;cursor:pointer;
+  font-family:'Poppins',sans-serif;transition:transform .15s;white-space:nowrap}
+.langbtn:active{transform:scale(.94)}
 @media(max-width:410px){
   .logo{font-size:17px}.logo img{height:32px}
   nav a{margin-left:7px;font-size:13px}nav a.don{padding:7px 10px;font-size:12.5px}
-  .langbtn{padding:4px 8px;font-size:11px}
+  .langbtn{padding:6px 11px;font-size:11.5px}
 }
 
 /* hero */

@@ -65,17 +65,24 @@ function sharePage(){
 // faq accordion
 function faq(btn){ btn.parentElement.classList.toggle('open'); }
 
-// ===== language toggle (Hindi default) =====
+// ===== single language toggle: button shows the language it switches TO =====
 function setLang(lang){
   document.querySelectorAll('[data-en]').forEach(function(el){
     if (!el.dataset.hi) { el.dataset.hi = el.textContent; }
     el.textContent = (lang === 'en') ? el.dataset.en : el.dataset.hi;
   });
   document.documentElement.lang = lang;
-  document.querySelectorAll('.langbtn').forEach(function(b){
-    b.classList.toggle('active', b.dataset.lang === lang);
-  });
+  var b = document.getElementById('langBtn');
+  if (b) {
+    b.textContent = (lang === 'en') ? 'हिंदी' : 'EN';
+    b.setAttribute('aria-label', lang === 'en' ? 'Switch to Hindi' : 'Switch to English');
+  }
   try { localStorage.setItem('hw_lang', lang); } catch(e){}
+}
+function toggleLang(){
+  var cur = 'hi';
+  try { cur = localStorage.getItem('hw_lang') || 'hi'; } catch(e){}
+  setLang(cur === 'en' ? 'hi' : 'en');
 }
 (function(){
   var lang = 'hi';
