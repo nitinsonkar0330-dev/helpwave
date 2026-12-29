@@ -64,3 +64,21 @@ function sharePage(){
 
 // faq accordion
 function faq(btn){ btn.parentElement.classList.toggle('open'); }
+
+// ===== language toggle (Hindi default) =====
+function setLang(lang){
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    if (!el.dataset.hi) { el.dataset.hi = el.textContent; }
+    el.textContent = (lang === 'en') ? el.dataset.en : el.dataset.hi;
+  });
+  document.documentElement.lang = lang;
+  document.querySelectorAll('.langbtn').forEach(function(b){
+    b.classList.toggle('active', b.dataset.lang === lang);
+  });
+  try { localStorage.setItem('hw_lang', lang); } catch(e){}
+}
+(function(){
+  var lang = 'hi';
+  try { lang = localStorage.getItem('hw_lang') || 'hi'; } catch(e){}
+  setLang(lang);
+})();

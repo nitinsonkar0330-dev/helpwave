@@ -1,4 +1,4 @@
-/* HelpWave v2 – attractive, trusted, mobile-first */
+/* HelpWave v2.1 – language toggle */
 :root{
   --navy:#0b1220; --navy2:#101a2c; --panel:#141f33; --green:#16A36A; --green2:#0e8f5a;
   --gold:#D69E36; --white:#fff; --muted:#9fb0c7; --line:rgba(255,255,255,.1);
@@ -18,13 +18,27 @@ h1,h2,h3,.logo,.btn,.amt{font-family:'Baloo 2','Poppins',sans-serif}
 /* header */
 header{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:8px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
 .logo img{height:38px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.5)}
 .logo span{color:var(--green)}
-nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;margin-left:14px}
-nav a.don{color:#fff;background:linear-gradient(135deg,var(--green),var(--green2));padding:8px 16px;
+.hdright{display:flex;align-items:center;gap:10px}
+nav{display:flex;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;margin-left:12px}
+nav a.don{color:#fff;background:linear-gradient(135deg,var(--green),var(--green2));padding:8px 14px;
   border-radius:999px;box-shadow:0 4px 14px rgba(22,163,106,.35)}
+
+/* language toggle */
+.langt{display:flex;gap:3px;background:rgba(255,255,255,.08);border:1px solid var(--line);
+  border-radius:999px;padding:3px}
+.langbtn{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:12px;
+  padding:5px 11px;border-radius:999px;cursor:pointer;font-family:'Poppins',sans-serif}
+.langbtn.active{background:var(--green);color:#fff}
+@media(max-width:410px){
+  .logo{font-size:17px}.logo img{height:32px}
+  nav a{margin-left:7px;font-size:13px}nav a.don{padding:7px 10px;font-size:12.5px}
+  .langbtn{padding:4px 8px;font-size:11px}
+}
 
 /* hero */
 .hero{text-align:center;padding:22px 0 8px;position:relative}
