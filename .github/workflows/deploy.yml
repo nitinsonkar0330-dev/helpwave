@@ -27,17 +27,19 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Build QR asset
+      # NOTE: the three asset files below hold base64 text of the real
+      # images (binary-upload limitation of the API route used).
+      # They are decoded into the real .jpg files at build time.
+      - name: Decode image assets
         run: |
-          pip install qrcode
           python3 - <<'PY'
-          import qrcode, qrcode.image.svg
-          payload = "upi://pay?pa=nitinsonkar811@nyes&pn=NITIN SONKAR"
-          qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=10, border=2)
-          qr.add_data(payload)
-          qr.make(fit=True)
-          img = qr.make_image(image_factory=qrcode.image.svg.SvgPathImage, fill_color="#101827", back_color="white")
-          img.save("assets/qr-code.svg")
+          import base64, os
+          pairs = [("assets/qr-card.jpg","assets/qr-real.jpg"),
+                   ("assets/banner.jpg","assets/banner-real.jpg"),
+                   ("assets/logo.jpg","assets/logo-real.jpg")]
+          for src, dst in pairs:
+              open(dst, "wb").write(base64.b64decode(open(src, "rb").read()))
+              os.remove(src)
           PY
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
