@@ -5,8 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HelpWave – Every Small Help Makes a Difference</title>
 <meta name="description" content="HelpWave – ek personal PC-building dream. Small Help, Big Dreams. Har rupye ka hisaab sabke samne.">
-<meta name="theme-color" content="#101827">
+<meta property="og:title" content="HelpWave – Every Small Help Makes a Difference">
+<meta property="og:description" content="Ek personal PC-building campaign. Har rupye ka hisaab sabke samne. Small help, big dreams.">
+<meta property="og:image" content="assets/banner-real.jpg">
+<meta name="theme-color" content="#0b1220">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>❤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,7 +29,7 @@
 
 <main id="top" class="wrap">
 
-  <!-- 2. HERO -->
+  <!-- HERO -->
   <section class="hero">
     <img class="banner" src="assets/banner-real.jpg" alt="HelpWave – One Wave. Many Dreams. Gaming, Coding, Study, Social Help">
     <div class="kicker">Official Page • Our Dream ₹1,00,000</div>
@@ -33,13 +39,31 @@
       <div class="amt">₹1,00,000</div>
       <div class="lbl">TOTAL GOAL • CURRENT TARGET ₹5,000 (POWER SUPPLY + UPS)</div>
     </div>
-    <a class="btn" href="#donate">SUPPORT HELPWAVE</a>
+    <div class="ctarow"><a class="btn" href="#donate">SUPPORT HELPWAVE</a></div>
+    <div class="chips">
+      <span class="chip"><b>✓</b> 100% Transparent</span>
+      <span class="chip"><b>✓</b> Daily Public Updates</span>
+      <span class="chip"><b>✓</b> Direct UPI – No Middleman</span>
+      <span class="chip"><b>✓</b> Verified Records</span>
+    </div>
+    <div class="soc">
+      <a class="ig" href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.15" fill="#fff" stroke="none"/></svg>
+      </a>
+      <a class="yt" href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.8z" fill="#fff"/><path d="M9.8 15.1V8.9L15.4 12z" fill="#FF0000"/></svg>
+      </a>
+      <a class="fb" href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M13.4 21.5v-6.9h2.3l.35-2.7h-2.65v-1.7c0-.78.22-1.32 1.34-1.32h1.43V6.5c-.25-.03-1.1-.1-2.08-.1-2.06 0-3.47 1.25-3.47 3.56v1.94H8.3v2.7h2.35v6.9a11 11 0 0 0 2.75 0z" fill="#1877F2"/></svg>
+      </a>
+    </div>
+    <div class="soclbl">Follow the journey – daily updates on all 3</div>
     <p class="note">Donate any amount, even ₹1. Every contribution is voluntary. Thank you for being here!</p>
   </section>
 
-  <!-- 3. LIVE PROGRESS -->
+  <!-- LIVE PROGRESS -->
   <section>
-    <h2>Live Progress</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Live Progress</h2></div>
     <div class="statgrid">
       <div class="stat"><div class="v" id="stRaised">₹0</div><div class="k">Total raised</div></div>
       <div class="stat"><div class="v" id="stLeft">₹1,00,000</div><div class="k">Remaining to goal</div></div>
@@ -48,9 +72,9 @@
     <div class="barlabel"><span id="pctDream">0% of dream</span><span>₹1,00,000</span></div>
   </section>
 
-  <!-- 4. CURRENT TARGET -->
+  <!-- CURRENT TARGET -->
   <section>
-    <h2>Current Target</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Current Target</h2></div>
     <div class="target">
       <div class="t">Power Supply + UPS</div>
       <div class="a">₹5,000</div>
@@ -59,12 +83,13 @@
     </div>
   </section>
 
-  <!-- 5. DONATE NOW -->
+  <!-- DONATE NOW -->
   <section id="donate">
-    <h2>Support Our Dream <span style="color:#ff5b7a">❤️</span></h2>
+    <div class="sec-head"><span class="dot"></span><h2>Support Our Dream <span style="color:#ff5b7a">❤️</span></h2></div>
     <p class="lead">Scan the QR code using any supported UPI app.</p>
     <div class="card donate-card">
       <img src="assets/qr-real.jpg" alt="HelpWave UPI QR – Nitin Sonkar, nitinsonkar811@nyes">
+      <div class="safe">🔒 Payment seedha Nitin Sonkar ke UPI me – koi beech me nahi</div>
       <div class="upirow">
         <code>nitinsonkar811@nyes</code>
         <button class="copybtn" id="copyBtn" onclick="copyUpi()">COPY UPI ID</button>
@@ -78,17 +103,17 @@
     </div>
   </section>
 
-  <!-- 6. OUR STORY -->
+  <!-- OUR STORY -->
   <section class="story">
-    <h2>Our Story</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Our Story</h2></div>
     <p><b>HelpWave ek personal PC-building campaign hai</b> — registered charity nahi. Ek student ka apna sapna hai: ek aisa PC jispe gaming ho, coding ho, AI seekha ja sake aur content banaya ja sake.</p>
     <p>Iska shuruaat zero se ho rahi hai — ek-ek part ke saath. Pehla target Power Supply + UPS ka hai, kyunki bijli ka saath na mile to koi bhi kaam ruk jata hai.</p>
     <p>Hum yahan koi drama nahi karte — sirf sach: jitna aaya, jitna kharch hua, sab is page par sabke samne likha jayega.</p>
   </section>
 
-  <!-- 7. OUR GOALS -->
+  <!-- OUR GOALS -->
   <section>
-    <h2>Our Goals</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Our Goals</h2></div>
     <div class="goalgrid">
       <div class="goal"><div class="e">🎮</div><div class="t">Gaming</div><div class="d">Build and enjoy a gaming setup.</div></div>
       <div class="goal"><div class="e">💻</div><div class="t">Coding & Development</div><div class="d">Websites, software aur projects.</div></div>
@@ -97,9 +122,9 @@
     </div>
   </section>
 
-  <!-- 8. TRANSPARENCY -->
+  <!-- TRANSPARENCY -->
   <section>
-    <h2>Transparency Matters</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Transparency Matters</h2></div>
     <p class="lead">We will share regular updates about the amount received and how it is used.</p>
     <div class="statgrid">
       <div class="stat"><div class="v" id="stReceived">₹0</div><div class="k">Total received</div></div>
@@ -110,9 +135,9 @@
     <p class="note">Figures sirf verified records se update hote hain — har donation aur kharch ka record rakha jata hai.</p>
   </section>
 
-  <!-- 9. DAILY UPDATES -->
+  <!-- DAILY UPDATES -->
   <section>
-    <h2>Daily Updates</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Daily Updates</h2></div>
     <p class="lead">Taarikh ke hisaab se update. Yahan sirf verified payments dikhayi jaati hain.</p>
     <table>
       <thead><tr><th>Date</th><th>Update</th><th>Amount</th></tr></thead>
@@ -121,9 +146,9 @@
     <p class="note" id="updatesEmpty">Updates yahan roz apne aap dikhenge — pehla update aane par.</p>
   </section>
 
-  <!-- 10. KING OF THE DAY -->
+  <!-- KING OF THE DAY -->
   <section>
-    <h2>King of the Day 👑</h2>
+    <div class="sec-head"><span class="dot"></span><h2>King of the Day 👑</h2></div>
     <div class="king">
       <div class="crown">👑</div>
       <div class="who">Coming Soon</div>
@@ -131,18 +156,18 @@
     </div>
   </section>
 
-  <!-- 11. OUR PROMISE -->
+  <!-- OUR PROMISE -->
   <section>
-    <h2>Our Promise</h2>
+    <div class="sec-head"><span class="dot"></span><h2>Our Promise</h2></div>
     <div class="promise">
       <b>Our Dream Doesn't End Here.</b>
       <p>PC ka dream poora hone ke baad HelpWave ka use doosron ki madad ke liye hoga — aur kindness aage badhne ki koshish rahegi. ❤️</p>
     </div>
   </section>
 
-  <!-- 12. FAQ -->
+  <!-- FAQ -->
   <section>
-    <h2>FAQ</h2>
+    <div class="sec-head"><span class="dot"></span><h2>FAQ</h2></div>
     <div class="faq"><button onclick="faq(this)">Why are you collecting money? <span>▾</span></button>
       <div class="a">Ek personal PC build karne ke liye — gaming, coding, AI seekhne aur content banane ke liye. Ye personal campaign hai, charity nahi.</div></div>
     <div class="faq"><button onclick="faq(this)">How much is the total goal? <span>▾</span></button>
@@ -159,29 +184,62 @@
       <div class="a">Nahi. Ye ek vyaktigat PC-building campaign hai, registered charity nahi. Koi bhi contribution poori tarah voluntary hai.</div></div>
   </section>
 
-  <!-- 13. SOCIAL MEDIA -->
+  <!-- SOCIAL MEDIA -->
   <section>
-    <h2>Follow HelpWave</h2>
-    <p class="lead">Daily updates aur poori journey yahan milti hai.</p>
-    <div class="socials">
-      <a href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener">YouTube</a>
+    <div class="sec-head"><span class="dot"></span><h2>Follow HelpWave</h2></div>
+    <p class="lead">Daily updates aur poori journey yahan milti hai — tap karke turant jao.</p>
+    <div class="soc">
+      <a class="ig" href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.15" fill="#fff" stroke="none"/></svg>
+      </a>
+      <a class="yt" href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.8z" fill="#fff"/><path d="M9.8 15.1V8.9L15.4 12z" fill="#FF0000"/></svg>
+      </a>
+      <a class="fb" href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M13.4 21.5v-6.9h2.3l.35-2.7h-2.65v-1.7c0-.78.22-1.32 1.34-1.32h1.43V6.5c-.25-.03-1.1-.1-2.08-.1-2.06 0-3.47 1.25-3.47 3.56v1.94H8.3v2.7h2.35v6.9a11 11 0 0 0 2.75 0z" fill="#1877F2"/></svg>
+      </a>
     </div>
+    <div class="soclbl">Instagram • YouTube • Facebook</div>
   </section>
 
 </main>
 
-<!-- 14. FOOTER -->
 <footer>
   <div class="wrap">
     <div class="fw">HELPWAVE</div>
+    <div class="fsoc">
+      <a class="ig" href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.15" fill="#fff" stroke="none"/></svg>
+      </a>
+      <a class="yt" href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.8z" fill="#fff"/><path d="M9.8 15.1V8.9L15.4 12z" fill="#FF0000"/></svg>
+      </a>
+      <a class="fb" href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener" aria-label="Facebook">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M13.4 21.5v-6.9h2.3l.35-2.7h-2.65v-1.7c0-.78.22-1.32 1.34-1.32h1.43V6.5c-.25-.03-1.1-.1-2.08-.1-2.06 0-3.47 1.25-3.47 3.56v1.94H8.3v2.7h2.35v6.9a11 11 0 0 0 2.75 0z" fill="#1877F2"/></svg>
+      </a>
+    </div>
     <p>Thank you for being part of our journey. ❤️</p>
     <p>Contact: Instagram DM @helpwave_official</p>
     <p>Ye ek personal PC-building campaign hai, registered charity nahi. Donations voluntary hain; payment dete samay UPI app me beneficiary name zaroor verify karein. Amounts manually verified records se update hote hain.</p>
     <p>© <span id="yr"></span> HelpWave • Small Help, Big Dreams.</p>
   </div>
 </footer>
+
+<!-- always-visible bottom bar -->
+<div class="dock">
+  <div class="soc">
+    <a class="ig" href="https://www.instagram.com/helpwave_official/" target="_blank" rel="noopener" aria-label="Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.15" fill="#fff" stroke="none"/></svg>
+    </a>
+    <a class="yt" href="https://www.youtube.com/@helpwave_official" target="_blank" rel="noopener" aria-label="YouTube">
+      <svg viewBox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.8z" fill="#fff"/><path d="M9.8 15.1V8.9L15.4 12z" fill="#FF0000"/></svg>
+    </a>
+    <a class="fb" href="https://www.facebook.com/helpwave.official" target="_blank" rel="noopener" aria-label="Facebook">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff"/><path d="M13.4 21.5v-6.9h2.3l.35-2.7h-2.65v-1.7c0-.78.22-1.32 1.34-1.32h1.43V6.5c-.25-.03-1.1-.1-2.08-.1-2.06 0-3.47 1.25-3.47 3.56v1.94H8.3v2.7h2.35v6.9a11 11 0 0 0 2.75 0z" fill="#1877F2"/></svg>
+    </a>
+  </div>
+  <a class="btn don" href="#donate">DONATE NOW ❤️</a>
+</div>
 
 <script src="script.js"></script>
 </body>
