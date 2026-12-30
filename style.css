@@ -1,4 +1,4 @@
-/* HelpWave v2.2 – single language toggle button */
+/* HelpWave v2.3 – Refer & Earn referral cards */
 :root{
   --navy:#0b1220; --navy2:#101a2c; --panel:#141f33; --green:#16A36A; --green2:#0e8f5a;
   --gold:#D69E36; --white:#fff; --muted:#9fb0c7; --line:rgba(255,255,255,.1);
@@ -124,6 +124,31 @@ section .lead{color:var(--muted);font-size:14px;margin-bottom:14px}
 .donate-card .note{color:#6b7a90}
 .apps{color:var(--muted);font-size:12.5px;margin-top:6px;text-align:center}
 .donate-card .apps{color:#6b7a90}
+
+/* app referrals */
+.refgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.refcard{display:flex;flex-direction:column;align-items:flex-start;gap:7px;background:var(--panel);
+  border:1px solid var(--line);border-left:3px solid rgba(255,255,255,.18);border-radius:16px;padding:14px;
+  text-decoration:none;color:#fff;transition:transform .15s}
+.refcard:active{transform:scale(.96)}
+.refcard.paytm{border-left-color:#00BAF2}
+.refcard.kotak{border-left-color:#ED1C24}
+.refcard.gpay{border-left-color:#4285F4}
+.refcard.phonepe{border-left-color:#5F259F}
+.refcard.navi{border-left-color:#8E2DE2}
+.refcard.bhim{border-left-color:#E8871E}
+.reflogo{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:20px;font-family:'Baloo 2','Poppins',sans-serif;color:#fff;flex:0 0 auto}
+.reflogo svg{width:24px;height:24px;display:block}
+.reflogo.paytm{background:#00BAF2}
+.reflogo.gpay{background:#4285F4}
+.reflogo.phonepe{background:#5F259F}
+.reflogo.kotak{background:#ED1C24}
+.reflogo.navi{background:linear-gradient(135deg,#4a3aff,#8e2de2)}
+.reflogo.bhim{background:linear-gradient(135deg,#f2a03d,#e4572e)}
+.refname{font-weight:700;font-size:14.5px}
+.refd{color:var(--muted);font-size:12.5px;line-height:1.5}
+.refbtn{margin-top:auto;color:#5fe3ac;font-weight:700;font-size:13px}
 
 /* goals */
 .goalgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
