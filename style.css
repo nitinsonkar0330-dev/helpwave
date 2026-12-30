@@ -1,4 +1,4 @@
-/* HelpWave v2.3 – Refer & Earn referral cards */
+/* HelpWave v2.4 – Refer & Earn referral cards + exact app logos */
 :root{
   --navy:#0b1220; --navy2:#101a2c; --panel:#141f33; --green:#16A36A; --green2:#0e8f5a;
   --gold:#D69E36; --white:#fff; --muted:#9fb0c7; --line:rgba(255,255,255,.1);
@@ -139,9 +139,10 @@ section .lead{color:var(--muted);font-size:14px;margin-bottom:14px}
 .refcard.bhim{border-left-color:#E8871E}
 .reflogo{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;
   font-weight:800;font-size:20px;font-family:'Baloo 2','Poppins',sans-serif;color:#fff;flex:0 0 auto}
-.reflogo svg{width:24px;height:24px;display:block}
+.reflogo img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.reflogo.gpay{background:#fff}
+.reflogo.gpay img{object-fit:contain;width:calc(100% - 10px);height:calc(100% - 10px);margin:auto}
 .reflogo.paytm{background:#00BAF2}
-.reflogo.gpay{background:#4285F4}
 .reflogo.phonepe{background:#5F259F}
 .reflogo.kotak{background:#ED1C24}
 .reflogo.navi{background:linear-gradient(135deg,#4a3aff,#8e2de2)}
@@ -196,7 +197,4 @@ th{color:var(--gold);font-size:11.5px;letter-spacing:.6px}
 
 footer{padding:28px 0 30px;text-align:center;color:var(--muted);font-size:12.5px}
 footer .fw{color:var(--gold);font-weight:800;font-size:15px;font-family:'Baloo 2'}
-footer .fsoc{display:flex;gap:10px;justify-content:center;margin:12px 0}
-footer .fsoc a{width:38px;height:38px;border-radius:11px;display:flex;align-items:center;justify-content:center}
-footer .fsoc svg{width:19px;height:19px}
 footer p{margin-top:8px}
