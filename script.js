@@ -1,10 +1,12 @@
 // ===== HelpWave site data — ROZ YAHIN UPDATE KARO =====
-var TOTAL_RECEIVED = 0;   // ab tak verified aaya (₹)
+var TOTAL_RECEIVED = 15;  // ab tak verified aaya (₹)
 var TOTAL_SPENT    = 0;   // ab tak kharch (₹)
 var DREAM_TOTAL    = 100000;
 var PSU_TOTAL      = 5000;
 // Har din ki entry aise: { d: '30 Dec', t: 'Campaign Update', a: 150 }
-var UPDATES = [];
+var UPDATES = [
+  { d: '31 Dec', t: 'Deepak ji – pehli madad ❤️', a: 15 }
+];
 
 function fmt(n){ return '₹' + n.toLocaleString('en-IN'); }
 
