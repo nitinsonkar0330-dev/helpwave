@@ -9,15 +9,10 @@ var UPDATES = [
 ];
 
 function fmt(n){ return '₹' + n.toLocaleString('en-IN'); }
-function pctTxt(p, suffix){
-  // chhote amounts par bhi asli number dikhaye (0.02%, 0.3%) — round-off se 0% nahi dikhega
-  var v = (p >= 1) ? Math.round(p) : Math.round(p * 100) / 100;
-  return v + suffix;
-}
 
 document.getElementById('yr').textContent = new Date().getFullYear();
 
-// progress
+// progress — sirf ₹ system, percent nahi
 var received = TOTAL_RECEIVED, spent = TOTAL_SPENT, balance = received - spent;
 document.getElementById('stRaised').textContent  = fmt(received);
 document.getElementById('stReceived').textContent = fmt(received);
@@ -27,11 +22,11 @@ document.getElementById('stLeft').textContent     = fmt(Math.max(0, DREAM_TOTAL 
 document.getElementById('stGoalLeft').textContent = fmt(Math.max(0, DREAM_TOTAL - received));
 var pDream = Math.min(100, received / DREAM_TOTAL * 100);
 document.getElementById('barDream').style.width = pDream + '%';
-document.getElementById('pctDream').textContent = pctTxt(pDream, '% of dream');
+document.getElementById('raiseDream').textContent = fmt(received) + ' raised';
 var psuLeft = Math.max(0, PSU_TOTAL - received);
 var pPsu = Math.min(100, received / PSU_TOTAL * 100);
 document.getElementById('barPsu').style.width = pPsu + '%';
-document.getElementById('pctPsu').textContent = pctTxt(pPsu, '% raised');
+document.getElementById('raisePsu').textContent = fmt(received) + ' raised';
 document.getElementById('psuLeft').textContent = fmt(psuLeft) + ' remaining';
 
 // daily updates table
